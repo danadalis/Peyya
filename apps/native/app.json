@@ -1,0 +1,17 @@
+{
+	"expo": {
+		"scheme": "Peyya",
+		"userInterfaceStyle": "automatic",
+		"orientation": "default",
+		"web": {
+			"bundler": "metro"
+		},
+		"name": "Peyya",
+		"slug": "Peyya",
+		"plugins": ["expo-font"],
+		"experiments": {
+			"typedRoutes": true,
+			"reactCompiler": true
+		}
+	}
+}
